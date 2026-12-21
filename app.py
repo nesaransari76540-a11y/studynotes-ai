@@ -300,7 +300,15 @@ def make_notes(transcript, language, fallback=False):
 # ---------- PDF FONT ----------
 
 def find_pdf_font():
-    candidates = [
+    candidates = [candidates = [
+    os.path.join(
+        os.path.dirname(__file__),
+        "fonts",
+        "NotoSansDevanagari-Regular.ttf"
+    ),
+    os.environ.get("STUDYNOTES_FONT", ""),
+    "NotoSansDevanagari-Regular.ttf"
+    ]
         os.path.join(
             BASE_DIR,
             "fonts",
