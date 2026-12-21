@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyNotes AI — YouTube to Study Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="logo">✦</span> StudyNotes <b>AI</b></a><span class="free">100% FREE FOR STUDENTS</span></header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span></span> YOUR PERSONAL AI STUDY ASSISTANT</div>
+<h1>Turn YouTube lessons<br><em>into clear study notes.</em></h1>
+<p class="sub">Paste an educational video link. Get structured notes, key concepts and revision questions in your language.</p>
+<div class="panel">
+<label for="videoUrl">YOUTUBE VIDEO LINK</label>
+<div class="urlbox"><span>▶</span><input id="videoUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="url"></div>
+<div class="controls">
+<div class="language"><span>NOTES LANGUAGE</span><div class="toggle"><button class="lang active" data-lang="hi">हिन्दी</button><button class="lang" data-lang="en">English</button></div></div>
+<div class="limit"><span>DAILY GENERATIONS</span><strong id="usage">— / 10</strong></div>
+</div>
+<button id="generate" class="primary">Generate my notes <span>→</span></button>
+<p class="fine">No subscription. No payment. Maximum 10 PDF generations per day.</p>
+</div>
+<div id="status" class="status" aria-live="polite"></div>
+</section>
+<section id="result" class="result hidden">
+<div class="resulthead"><div><div class="eyebrow">YOUR LEARNING MATERIAL</div><h2>Study notes are ready</h2></div><div class="actions"><button id="save" class="secondary">☆ Save</button><button id="download" class="primary small">↓ Download PDF</button></div></div>
+<article id="notes" class="notes"></article>
+</section>
+<section class="features">
+<div><span>01</span><h3>Understand faster</h3><p>Organized explanations instead of scattered video timestamps.</p></div>
+<div><span>02</span><h3>Revise smarter</h3><p>Definitions, key points and exam-style questions in one place.</p></div>
+<div><span>03</span><h3>Your language</h3><p>Choose Hindi or English before generating your notes.</p></div>
+</section>
+<section class="saved"><div class="savedhead"><h2>Saved notes</h2><span>Stored on this device</span></div><div id="savedList" class="savedlist">Your saved notes will appear here.</div></section>
+</main>
+<footer>StudyNotes AI <span>Made for learners, not subscriptions.</span></footer>
+<script src="/static/app.js"></script>
+</body></html>
